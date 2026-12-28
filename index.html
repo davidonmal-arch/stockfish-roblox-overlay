@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stockfish Overlay — Ключи</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">♞</div>
+    <div>
+      <h1>Stockfish Overlay</h1>
+      <p class="sub">Ключи для Roblox Chess · получи ключ и вставь его в окно программы</p>
+    </div>
+    <div class="status" id="status">загрузка…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h2>Получить ключ</h2>
+    <p>Ключ активируется в окне <b>Stockfish Overlay → вкладка «Ключ»</b>. Один ключ — одно устройство.</p>
+    <button id="claim" class="btn primary">🎁 Получить свободный ключ</button>
+    <div class="result" id="result"></div>
+  </section>
+
+  <section>
+    <h2>Все ключи <span id="count" class="pill"></span></h2>
+    <div class="keys" id="keys"></div>
+  </section>
+
+  <section class="how">
+    <h2>Как активировать</h2>
+    <ol>
+      <li>Скачай папку <code>stockfish-roblox-overlay</code> и запусти <code>run.bat</code>.</li>
+      <li>Открой вкладку <b>Ключ</b>, вставь ключ и нажми <b>Активировать</b>.</li>
+      <li>Если интернета нет — ключ можно активировать офлайн, он сохранён на сайте в списке.</li>
+    </ol>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
